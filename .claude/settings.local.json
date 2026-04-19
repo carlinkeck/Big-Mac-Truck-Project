@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(command -v npm)",
+      "Bash(where npm *)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
